@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Poppins:wght@300;400;500;600&display=swap');
+
+:root {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-cream text-cocoa overflow-x-hidden;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Custom selection to match the cherry red */
+::selection {
+  @apply bg-cherry text-white;
+}
+
+.font-serif {
+  font-family: 'Playfair Display', serif;
+}
