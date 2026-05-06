@@ -8,7 +8,9 @@ const IMAGES = [
   "/Cakes/5.jpeg",
   "/Cakes/b (13).jpeg",
   "/Cakes/b (15).jpeg",
-  "/Cakes/brow.jpeg"
+  "/Cakes/brow.jpeg",
+   "/Cakes/a (3).jpeg", "/Cakes/a (4).jpeg", "/Cakes/a (5).jpeg",  "/Cakes/a (8).jpeg", "/Cakes/a (10).jpeg", "/Cakes/a (11).jpeg", "/Cakes/a (13).jpeg",
+   "/Cakes/a (15).jpeg",
 ];
 
 const Gallery = () => {
@@ -38,11 +40,20 @@ const Gallery = () => {
       </div>
 
       <div className="relative flex overflow-hidden">
-        <motion.div 
-          className="flex gap-8 whitespace-nowrap"
-          animate={{ x: ["0%", "-50%"] }}
-          transition={{ duration: 30, ease: "linear", repeat: Infinity }}
-        >
+       <motion.div 
+  className="flex gap-8" // Remove whitespace-nowrap, flex-row is default
+  animate={{ x: ["0%", "-50%"] }}
+  transition={{ 
+    duration: 120, 
+    ease: "linear", 
+    repeat: Infinity,
+    // Add this to prevent the "rest" at the end of a cycle
+    repeatType: "loop" 
+  }}
+  // Use GPU acceleration
+  style={{ display: "flex", width: "max-content" }}
+>
+  
           {slowImages.map((src, i) => (
             <motion.div 
               key={i}

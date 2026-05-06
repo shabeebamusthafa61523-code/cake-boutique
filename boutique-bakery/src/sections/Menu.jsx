@@ -9,7 +9,7 @@ const menuData = [
   { id: 5, title: "Chocolate Cream", price: "900", category: "The Classics", img: "/Cakes/cre.jpeg" },
   { id: 6, title: "Honey Almond", price: "1100", category: "Specialty", img: "/Cakes/1.jpeg" },
   { id: 7, title: "Vancho", price: "1000", category: "Artisan", img: "/Cakes/van.jpeg" },
-  { id: 8, title: "Milk Cake", price: "1200", category: "Signature", img: "/Cakes/4.jpeg" },
+  { id: 8, title: "Milk Cake", price: "1200", category: "Signature", img: "/Cakes/2.jpeg" },
   { id: 9, title: "Raffaello", price: "1300", category: "Signature", img: "/Cakes/raf.jpeg" },
   { id: 10, title: "Choconut / Chocotruffle", price: "1100", category: "Chocolate", img: "/Cakes/tru.jpeg" },
   { id: 11, title: "Choco Caramel", price: "1250", category: "Chocolate", img: "/Cakes/caramel.jpeg" },
